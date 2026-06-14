@@ -38,7 +38,7 @@ Ce projet met en avant l'utilisation des standards de développement sous Unity 
 ## 🛠️ Crédits et Technologies
 
 * **Moteur de jeu :** Unity 2022+ / C#
-* **Développement et Intégration :** [Antoine BENJAMIN PIERROT]
+* **Développement et Intégration :** Antoine BENJAMIN PIERROT
 * **Ressources Graphiques :** [Kenney.nl](https://kenney.nl/)
-* **Musiques et SFX :** [IHateTuesdays]
-* **Police :** [Tiny Worlds]
+* **Musiques et SFX :** IHateTuesdays
+* **Police :** Tiny Worlds
